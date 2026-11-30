@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 70 48" fill="none">
+  <!-- Back people -->
+  <circle cx="17" cy="12" r="8" fill="#D0D5D7"></circle>
+  <circle cx="53" cy="12" r="8" fill="#D0D5D7"></circle>
+
+  <path d="M4 30 Q4 20 15 20 Q26 20 26 30 L26 37 L4 37 Z" fill="#D0D5D7"></path>
+
+  <path d="M44 30 Q44 20 55 20 Q66 20 66 30 L66 37 L44 37 Z" fill="#D0D5D7"></path>
+
+  <!-- Front person -->
+  <circle cx="35" cy="17" r="9" fill="#5F6F75"></circle>
+
+  <path d="M23 43 L23 37 Q23 27 35 27 Q47 27 47 37 L47 43 Q47 46 44 46 L26 46 Q23 46 23 43 Z" fill="#5F6F75"></path>
+</svg>

@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="51" height="35" viewBox="0 0 51 35">
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <!-- Search lens -->
+    <circle cx="18.5" cy="16.5" r="7.1" fill="#D8DEE1" stroke="#D8DEE1" stroke-width="1.1"/>
+    <!-- User silhouette -->
+    <circle cx="18.5" cy="14.2" r="2.05" fill="#7D8A90" stroke="none"/>
+    <path d="M14.8 20.1c.45-2.05 1.9-3.25 3.7-3.25s3.25 1.2 3.7 3.25" stroke="#7D8A90" stroke-width="1.55"/>
+    <!-- Handle -->
+    <path d="M23.9 22.1 30.8 29" stroke="#7D8A90" stroke-width="4.4"/>
+    <path d="M23.9 22.1 30.8 29" stroke="#D8DEE1" stroke-width="1.1"/>
+  </g>
+</svg>

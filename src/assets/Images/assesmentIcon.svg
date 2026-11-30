@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" fill="none">
+  <!-- Soft warm glow -->
+  <circle cx="15.5" cy="18" r="13" fill="#F6B84D" opacity="0.12"/>
+  <circle cx="15.5" cy="18" r="10.2" fill="#F7C66B" opacity="0.22"/>
+  <!-- Idea / achievement badge -->
+  <circle cx="15.5" cy="18" r="8.1" fill="#FFFFFF"/>
+  <circle cx="15.5" cy="18" r="6.7" fill="#FFF3D8"/>
+  <path d="M11.1 15.1L13.3 16.3L15.5 12.8L17.7 16.3L19.9 15.1L18.5 20.1H12.5L11.1 15.1Z" fill="#F5A623"/>
+  <path d="M12.9 21.1H18.1" stroke="#D98B16" stroke-width="1.25" stroke-linecap="round"/>
+  <path d="M13.7 22.5H17.3" stroke="#E6A13A" stroke-width="1.1" stroke-linecap="round"/>
+  <!-- Growth chart columns -->
+  <path d="M24 31.5H29.2V40.5H24V31.5Z" fill="#C7CDD0"/>
+  <path d="M30.7 26.8H35.9V40.5H30.7V26.8Z" fill="#B9C1C5"/>
+  <path d="M37.4 22.1H42.6V40.5H37.4V22.1Z" fill="#C7CDD0"/>
+  <path d="M23 41.1H43.5" stroke="#AAB3B8" stroke-width="1.2" stroke-linecap="round"/>
+  <!-- Rising trend line and arrow -->
+  <path d="M22.2 24.4L28.1 20.8L33.4 18.6L40.8 10.8" stroke="#687982" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M37.1 10.8H40.8V14.5" stroke="#687982" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="42" height="38" viewBox="0 0 42 38" fill="none">
+  <g stroke="none">
+    <!-- rear sheet -->
+    <path d="M13 4h14v23H13z" fill="#D4D9DE"/>
+    <!-- offset lower sheet -->
+    <path d="M17 9h12v25H17z" fill="#6B7888"/>
+    <!-- front page -->
+    <path d="M10 6h14v24H10z" fill="#C9CED4"/>
+    <path d="M13 11h8M13 15h8M13 19h8M13 23h6" stroke="#FFFFFF" stroke-width="1.4" stroke-linecap="round"/>
+    <path d="M10 30h14" stroke="#6B7888" stroke-width="1.1"/>
+  </g>
+</svg>
