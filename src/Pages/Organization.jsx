@@ -33,7 +33,6 @@ import AntModel from "../Components/AntModal.jsx";
 import {CreateGroupModal,CreateFormModals,CreateFormModals2} from "../Components/Modal.jsx";
 import {BtnTextBootstrapComponent,BtnTextComponent} from "../Components/btnTextComponent.jsx";
 
-// import { tooltipReducer } from "recharts/types/state/tooltipSlice.js";
 function Organization() {
    const [value, setValue] =useState('companies');
 
@@ -46,8 +45,6 @@ function Organization() {
   let [currentPage, setCurrentPage] = useState(1);
   let [noOfRecordsforPage, setNoOfRecordsforPage] = useState(11);
   const [open, setOpen] = useState(false);
-  // const [showTable1, setshowTable1] = useState(false);
-  // let [showTable2, setshowTable2] = useState(false);
   let currentPageNumber = currentPage;
   let noOfRecords = noOfRecordsforPage;
   let startIndex = (currentPageNumber - 1) * noOfRecords;
@@ -86,24 +83,23 @@ function Organization() {
           className={`overflow-x-hidden scrollbar-none overflow-y-auto ${showSecondarySideBar ? "col-start-3" : "col-start-2"} translate-y-[40px]`}
         >
           {/* main top Bar /  search bar */}
-          <div className="border border-1 border-dashed border-t-0 border-[#E5E8EB] flex justify-center gap-[15px] items-center flex-col sm:flex-row sm:justify-between sm:items-end sm:h-[50px] h-[150px] p-[10px]">
-            <div className="border border-2 border-[#E5E8EB] p-[10px] rounded-xl text-gray-400 h-[40px] w-[280px] flex items-center justify-between">
-              <p className="text-[18px]">
-          
-                <FontAwesomeIcon icon={faSearch} /> Search
-              </p>
-              <p className="text-[18px]">Ctrl/+E</p>
-            </div>
-            <div className="flex gap-3 items-center">
-              <img className="h-[25px] w-[25px]" src={flag} alt="#" />
-              <img className="h-[25px] w-[25px]" src={book} alt="#" />
-              <div className="text-white bg-[#B51C7F] h-[40px] w-[40px] rounded-[50%] text-[12px] flex items-center justify-center">
-                LM
-              </div>
-            </div>
-          </div>
+         <div className="border-l-1 border-r-1 border-b-1 border-t-0 border-dashed border-[#E5E8EB] flex justify-center gap-[15px] items-center flex-col sm:flex-row sm:justify-between sm:items-end sm:h-[50px] h-[150px] p-[10px] pt-[40px]">
+                                                   <div className="border border-2 border-[#E5E8EB] p-[10px] rounded-xl text-gray-400 h-[40px] w-[280px] flex items-center justify-between">
+                                                     <p className="text-[18px]">
+                                                       <FontAwesomeIcon icon={faSearch} /> Search
+                                                     </p>
+                                                     <p className="text-[18px]">Ctrl/+E</p>
+                                                   </div>
+                                                   <div className="flex gap-3 items-center">
+                                                     <img className="h-[25px] w-[25px]" src={flag} alt="#" />
+                                                     <img className="h-[25px] w-[25px]" src={book} alt="#" />
+                                                     <div className="text-white bg-[#B51C7F] h-[40px] w-[40px] rounded-[50%] text-[12px] flex items-center justify-center">
+                                                       LM
+                                                     </div>
+                                                   </div>
+                                                 </div>
           {/* scnd mAin Bar */}
-          <div className="border border-l-0 border-r-0 border-1 border-dashed border-t-0 border-[#E5E8EB] flex gap-[15px] sm:gap-[0px] flex-col sm:flex-row justify-between items-center h-[76px] p-[10px]">
+          <div className="border-1 border-dashed border-collapsed border-[#E5E8EB] flex gap-[15px] sm:gap-[0px] flex-col sm:flex-row justify-between items-center h-[76px] p-[10px]">
             <div className="flex flex-1 min-w-0 w-full ">
             <Box sx={{ width: '100%', minWidth: 0, overflow: 'hidden','& .css-hzcega-MuiTabs-list': {
      gap:'15px'} }}>  

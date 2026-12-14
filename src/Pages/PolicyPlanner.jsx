@@ -8,6 +8,7 @@ import companyIcon from "../assets/Images/companyIcon.svg";
 import recordNotFound2 from "../assets/Images/recordNotFound2.png";
 import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
 import TableTopNav from "../Components/TableTopNav.jsx";
+import { DataTableForAttendancePlanner } from "../Components/TableForEmployees.jsx";
 import {
   faSearch,
   faPlus,
@@ -18,32 +19,30 @@ import Box from "@mui/material/Box";
 import TabContext from "@mui/lab/TabContext";
 import TabList from "@mui/lab/TabList";
 import TabPanel from "@mui/lab/TabPanel";
-import { Row, Col, Pagination } from "antd";
-import {
-  DataTableForCompany,
-  DataTableForLocations,
-  DataTableForBranches,
-  DataTableForDepartments,
-  DataTableForGrades,
-  DataTableForDesignations,
-  DataTableForJobTitles,
-} from "../Components/TableForEmployees.jsx";
-import youTubeLogo from "../assets/Images/youtubeLogo.png";
+// import { Row, Col, Pagination } from "antd";
+// import {
+//   DataTableForCompany,
+//   DataTableForLocations,
+//   DataTableForBranches,
+//   DataTableForDepartments,
+//   DataTableForGrades,
+//   DataTableForDesignations,
+//   DataTableForJobTitles,
+// } from "../Components/TableForEmployees.jsx";
+// import youTubeLogo from "../assets/Images/youtubeLogo.png";
 import locationIcon from "../assets/Images/locationIcon.svg";
-import areaIcon from "../assets/Images/areaIcon.png";
+// import areaIcon from "../assets/Images/areaIcon.png";
 import FilterModal from "../Components/FilterModal.jsx";
 import { employees } from "../Components/EmployeeData.js";
 import {
   CreateGroupModal,
-  CreateFormModals2,PolicyCreateModal
+  CreateFormModals2,
+  PolicyCreateModal,
 } from "../Components/Modal.jsx";
-import {
-  BtnTextBSComponentForAssetsPage,
-} from "../Components/btnTextComponent.jsx";
+import { BtnTextBSComponentForAssetsPage } from "../Components/btnTextComponent.jsx";
 
 function PolicyPlanner() {
   const [value, setValue] = useState("attendance");
-
   const handleChange = (event, newValue) => {
     setValue(newValue);
   };
@@ -61,7 +60,6 @@ function PolicyPlanner() {
   let [showNextModal, setShowNextModal] = useState(false);
   let [activeModalInBtnTxtComp, setActiveModalInBtnTxtComp] = useState(null);
   const [show, setShow] = useState(false);
-
   const handleClose = () => setShow(false);
   return (
     <>
@@ -230,10 +228,10 @@ function PolicyPlanner() {
               <>
                 <div className="p-[16px]">
                   <h2 className="font-bold text-[25px] text-[#616F77]">
-                   Attendance Policy Planner
+                    Attendance Policy Planner
                   </h2>
                   <p className="text-[18px] text-[#9F9EAB]">
-                  Manage attendance policies from one place
+                    Manage attendance policies from one place
                   </p>
                 </div>
                 <div className="flex flex-col gap-[15px]">
@@ -318,7 +316,8 @@ function PolicyPlanner() {
                             field: "select",
                             required: false,
                             disbale: true,
-                          },{
+                          },
+                          {
                             lbl: "Overtime Policy",
                             field: "select",
                             required: false,
@@ -330,7 +329,6 @@ function PolicyPlanner() {
                             required: false,
                             disbale: true,
                           },
-                          
                         ]}
                       />
                     )}
@@ -346,29 +344,25 @@ function PolicyPlanner() {
                   setOpenModalForAllBtn={setOpenModalForAllBtn}
                 />
               </>
-            ) : <></>}
+            ) : (
+              <></>
+            )}
           </div>
           {/* cards section */}
           <TabContext value={value}>
-            <TabPanel value="companyAssets">
+            <TabPanel value="attendance">
               <TableTopNav
-                noOfData={1}
-                setNoOfRecordsforPage={setNoOfRecordsforPage}
-                setOpen={setOpen}
-                data={employees}
-                setCurrentPage={setCurrentPage}
-              />
-              <div className="h-[400px] border-gray-100 shadow-sm">
-                <div className="flex flex-col  h-[100%] justify-center items-center">
-                  <img src={recordNotFound2} alt="#" />
-                  <p className="font-bold">No Records Found!</p>
-                </div>
-              </div>
-              <FilterModal open={open} setOpen={setOpen} />
+            noOfData={1}
+            setNoOfRecordsforPage={setNoOfRecordsforPage}
+            setOpen={setOpen}
+            setCurrentPage={setCurrentPage}
+          />
+          <FilterModal open={open} setOpen={setOpen} />
+          <DataTableForAttendancePlanner />
             </TabPanel>
 
-            <TabPanel value="assetAllocations">
-              <TableTopNav
+            <TabPanel value="request">
+            <TableTopNav
                 noOfData={1}
                 setNoOfRecordsforPage={setNoOfRecordsforPage}
                 setOpen={setOpen}
@@ -381,23 +375,7 @@ function PolicyPlanner() {
                   <p className="font-bold">No Records Found!</p>
                 </div>
               </div>
-              <FilterModal open={open} setOpen={setOpen} />
-            </TabPanel>
-            <TabPanel value="assetTypes">
-              <TableTopNav
-                noOfData={1}
-                setNoOfRecordsforPage={setNoOfRecordsforPage}
-                setOpen={setOpen}
-                data={employees}
-                setCurrentPage={setCurrentPage}
-              />
-              <div className="h-[400px] border-gray-100 shadow-sm">
-                <div className="flex flex-col  h-[100%] justify-center items-center">
-                  <img src={recordNotFound2} alt="#" />
-                  <p className="font-bold">No Records Found!</p>
-                </div>
-              </div>
-              <FilterModal open={open} setOpen={setOpen} />
+              <FilterModal open={open} setOpen={setOpen} /> 
             </TabPanel>
           </TabContext>
         </main>

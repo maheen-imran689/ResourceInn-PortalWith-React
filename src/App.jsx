@@ -14,6 +14,8 @@ import SalaryRevisions from "./Pages/SalaryRevisions.jsx";
 import LeaveEncashment from "./Pages/LeaveEncashment.jsx";
 import PolicyDocuments from "./Pages/PolicyDocuments.jsx";
 import PolicyPlanner from "./Pages/PolicyPlanner.jsx";
+import {ViewEmployementModal} from './Components/Modal.jsx'
+import AttendancePolicy from './Pages/AttendancePolicy.jsx'
 function App() {
   return (
     <>
@@ -25,7 +27,9 @@ function App() {
    {/* <SalaryRevisions/> */}
    {/* <LeaveEncashment/> */}
    {/* <PolicyDocuments/> */}
-   <PolicyPlanner/>
+   {/* <PolicyPlanner/> */}
+   {/* <ViewEmployementModal/> */}
+   <AttendancePolicy/>
     </>
   );
 }

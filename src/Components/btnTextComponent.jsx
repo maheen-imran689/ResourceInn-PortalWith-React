@@ -141,18 +141,21 @@ export let BtnTextBSComponentForAssetsPage =(props) =>{
                   Allocate
                 </button>
                 {activeModalInBtnTxtComp == 'AssetsAllocateBtn' && <>
-                 <CreateFormModals2 activeModalInBtnTxtComp={activeModalInBtnTxtComp} setActiveModalInBtnTxtComp={setActiveModalInBtnTxtComp}  dataOfForm={[{lbl:'Employee',field:'select',required:true,disbale:false},{lbl:'Asset Type',field:'select',required:true,disbale:false},{lbl:'Asset',field:'select',required:true,disbale:false},{lbl:'Allocation Date',field:'date',required:true,disbale:false},{lbl:'Allocation Date',field:'file',required:false,disbale:false} ,{lbl:'Description',field:'textArea',required:false,disbale:false}         
+                 <CreateFormModals2 activeModalInBtnTxtComp={activeModalInBtnTxtComp} setActiveModalInBtnTxtComp={setActiveModalInBtnTxtComp}  dataOfForm={[{lbl:'Employee',field:'select',required:true,disbale:false},{lbl:'Asset Type',field:'select',required:true,disbale:false},{lbl:'Asset',field:'select',required:true,disbale:false},{lbl:'Allocation Date',field:'date',required:true,disbale:false},{lbl:'Allocation Date',field:'file',required:false,disbale:false},{lbl:'Description',field:'textArea',required:false,disbale:false}         
                 ]} />
-                      </>}
+                  </>}
                 </div>
             :
             <div className="flex gap-[10px]">
                 <button className="rounded-lg w-[90px] text-white border border-1 border-[#460BA5] bg-[#460BA5] h-[32px] text-[12px] p-[2px] font-bold flex gap-[10px] items-center justify-center cursor-pointer" onClick={() =>{props.setOpenModalForAllBtn(true);
-                (props.hdng == 'Locations'?setActiveModalInBtnTxtComp('Locations'):props.hdng == 'Areas'?setActiveModalInBtnTxtComp('Areas'):props.hdng == 'Branches'?setActiveModalInBtnTxtComp('Branches'):props.hdng == 'Departments'?setActiveModalInBtnTxtComp('Departments'):props.hdng == 'Designations'?setActiveModalInBtnTxtComp('Designations'):props.hdng == 'Job Titles'?setActiveModalInBtnTxtComp('Job Titles'):props.hdng == 'Asset Types'?setActiveModalInBtnTxtComp('Asset Types'):<></>)
+                (props.hdng == 'Locations'?setActiveModalInBtnTxtComp('Locations'):props.hdng == 'Areas'?setActiveModalInBtnTxtComp('Areas'):props.hdng == 'Branches'?setActiveModalInBtnTxtComp('Branches'):props.hdng == 'Departments'?setActiveModalInBtnTxtComp('Departments'):props.hdng == 'Designations'?setActiveModalInBtnTxtComp('Designations'):props.hdng == 'Job Titles'?setActiveModalInBtnTxtComp('Job Titles'):props.hdng == 'Asset Types'?setActiveModalInBtnTxtComp('Asset Types'):props.hdng == 'Request Policy Planner'?setActiveModalInBtnTxtComp('Request Policy'):<></>)
                 }}>
                   <FontAwesomeIcon icon={faPlus} />
                   Create
                 </button>
+                {activeModalInBtnTxtComp == 'Request Policy' && <>
+                 <CreateFormModals2 activeModalInBtnTxtComp={activeModalInBtnTxtComp} setActiveModalInBtnTxtComp={setActiveModalInBtnTxtComp}  dataOfForm={[{lbl:'Name',field:'text',required:true,disbale:false},{lbl:'Applicable From',field:'date',required:true,disbale:false},{lbl:'End Date',field:'date',required:false,disbale:false},{lbl:'All Employees',field:'checkbox',required:false,disbale:false},{lbl:'Travel Policy',field:'select',required:true,disbale:true}]} />
+                      </>}
                 {activeModalInBtnTxtComp == 'Asset Types' && <>
                  <CreateFormModals2 activeModalInBtnTxtComp={activeModalInBtnTxtComp} setActiveModalInBtnTxtComp={setActiveModalInBtnTxtComp}  dataOfForm={[{lbl:'Name',field:'text',required:true,disbale:false},{lbl:'Active',field:'checkbox',required:false,disbale:false},{lbl:'Stock Asset',field:'checkbox',required:false,disbale:false},{lbl:'Description',field:'textArea',required:false,disbale:false}]} />
                       </>}
@@ -169,8 +172,6 @@ export let BtnTextBSComponentForAssetsPage =(props) =>{
                  {lbl:'Company',field:'select',required:true,disbale:false},{lbl:'Description',field:'textArea',required:false,disbale:false},
                 ]} />
                       </>}
-                  
-                        
                 </div>
             }    
               

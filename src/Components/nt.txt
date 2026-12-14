@@ -595,3 +595,127 @@ const App = () => {
     </>
   );
 };
+export function SelectRefresh2(props) {
+  let [searchValue, setSearchValue] = useState('');
+  let [selectState, setSelectState] = useState(false);
+  let [selectedEmployee, setSelectedEmployee] = useState(null);
+  let [ItemsToShow, setItemsToShow] = useState(props.arr);
+
+  // const itemsPerPage = 5;
+
+  // Searching employees
+  const filteredArr = props.arr.filter((item) => {
+    return (
+      item.departments.toLowerCase().includes(searchValue.trim().toLowerCase())
+    );
+  });
+  // Pagination
+  // const totalPages = Math.ceil(filteredArr.length / itemsPerPage);
+
+  // const startIndex = (currentPage - 1) * itemsPerPage;
+
+  // const currentItems = filteredArr.slice(
+  //   startIndex,
+  //   startIndex + itemsPerPage
+  // );
+
+  return (
+    <div className="relative w-full">
+      <div
+        onClick={() => {
+          if (!props.disable) {
+            setSelectState(!selectState);
+          }
+        }}
+        className={`flex justify-between items-center border border-[#A78BFA] rounded-md p-2 cursor-pointer ${
+          props.disable ? 'opacity-50 cursor-not-allowed' : ''
+        }`}
+      >
+        <span className="text-gray-600 text-sm">
+          {selectedEmployee
+            ? selectedEmployee.name
+            : `Select ${props.mainContext}`}
+        </span>
+
+        <FontAwesomeIcon
+          icon={faChevronDown}
+          className="text-gray-500 text-xs"
+        />
+      </div>
+      {/* Dropdown */}
+      {selectState && (
+        <div className="absolute top-full mt-1 z-50 border border-[#A78BFA] p-2 w-full bg-white shadow-md">
+
+          {/* Refresh and Search */}
+          <div className="flex items-center gap-1">
+
+            <button
+              onClick={() => {
+                setSearchValue('');
+              }}
+              className="bg-[#D9534F] flex items-center justify-center text-white rounded-md px-2 py-1"
+            >
+              <FontAwesomeIcon  style={{ width: "10px", height: "14px" }} icon={faSyncAlt} onClick={()=>setSelectedEmployee(null)} />
+            </button>
+            <div className="relative w-full">
+              <FontAwesomeIcon
+                icon={faSearch}
+                className="absolute right-3 top-1/2 -translate-y-1/2 text-gray-400"
+              />
+              <input
+                type="text"
+                placeholder="Search Employee"
+                className="w-full pl-2 pr-8 p-1 border border-gray-300 outline-none text-sm"
+                value={searchValue}
+                onChange={(e) => {
+                  setSearchValue(e.target.value);
+                }}
+              />
+            </div>
+          </div>
+          {/* Items Count */}
+          <p className="text-xs text-gray-500 bg-[#F9F9F9] p-2 mt-2">
+            Showing {filteredArr.length} of {props.arr.length} Items
+          </p>
+          {/* Employee List */}
+          <div className="h-[205px] w-[100%] overflow-y-scroll mt-2">
+            {/* <div className="flex items-center"> */}
+               
+            {ItemsToShow.length > 0 ? (
+              ItemsToShow.map((e) => (
+                <div className="flex items-center">
+                  <div className="h-[20px] flex items-center justify-center w-auto bg-white">
+                  <FontAwesomeIcon style={{height:'13px'}} icon={faCalculator} />
+                  </div>
+                
+                <div
+                  key={e.id}
+                  onClick={() => {
+                    setSelectedEmployee(e);
+                    setSelectState(false);
+                    setSearchValue('');
+                  }}
+                  className="flex items-center gap-2 p-2 mb-1 w-[100%] bg-[#F5F5F5] hover:bg-[#798992] group cursor-pointer"
+                >
+               
+                  {/* Employee Information */}
+                  <div className="w-[100%]">
+                    <p className="text-xs text-gray-700 group-hover:text-white">
+                      {e.departments} <span className="text-[10px]"></span>
+                    </p>
+                  </div>
+                </div>
+              </div>))
+            ) 
+            : (
+              <p className="text-center text-red-500 text-sm p-3">
+                No Employee Found
+              </p>
+            )}
+          </div>
+         </div>
+        // </div>
+      )}
+    </div>
+  );
+}

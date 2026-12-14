@@ -28,8 +28,8 @@ function Card(prop) {
   return (
     <>
       {!prop.progressBars && prop.NoRecord == true ? (
-        <div className="shadow-lg border rounded-lg border-1 border-[#F0F0F0] h-[250px]">
-          <div className="border border-dashed border-t-0 border-l-0 border-r-0 border-[#E5E8EB] p-[10px] flex justify-between">
+        <div className="shadow-lg rounded-lg border-1 border-[#F0F0F0] h-[250px]">
+          <div className="border-b-1 border-dashed border-t-0 border-l-0 border-r-0 border-[#E5E8EB] p-[10px] flex justify-between">
             <p className="font-bold">{prop.hdr}</p>
             <div>
               <div>Date</div>
@@ -42,8 +42,8 @@ function Card(prop) {
           </div>
         </div>
       ) : prop.graph == false ? (
-        <div className="shadow-lg border rounded-lg border-1 border-[#F0F0F0] h-auto">
-          <div className="border border-dashed border-t-0 border-l-0 border-r-0 border-[#E5E8EB] p-[10px] flex justify-between">
+        <div className="shadow-lg rounded-lg border-1 border-[#F0F0F0] h-auto">
+          <div className="border-b-1 border-dashed border-t-0 border-l-0 border-r-0 border-[#E5E8EB] p-[10px] flex justify-between">
             <p className="font-bold">{prop.hdr}</p>
             <div>
               <div>Date</div>
@@ -62,12 +62,10 @@ function Card(prop) {
               </>
             );
           })}
-          {/* <ProgressBars valueClr={prop.progressValueClr} progressWholeClr={prop.progressWholeClr} progressLeftSideData={prop.progressLeftSideData} progressRightSideData={prop.progressRightSideData}/> */}
-          {/* </div> */}
         </div>
       ) : (
-        <div className="shadow-lg border rounded-lg border-1 border-[#F0F0F0] h-[350px]">
-          <div className="border border-dashed border-t-0 border-l-0 border-r-0 border-[#E5E8EB] p-[10px] flex justify-between">
+        <div className="shadow-lg rounded-lg border-1 border-[#F0F0F0] h-[350px]">
+          <div className="border-b-1 border-dashed border-t-0 border-l-0 border-r-0 border-[#E5E8EB] p-[10px] flex justify-between">
             <p className="font-bold">{prop.hdr}</p>
             <div>
               <div>Date</div>
